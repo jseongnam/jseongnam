@@ -91,3 +91,29 @@ Repository: [github.com/jseongnam/taylor-root-prediction](https://github.com/jse
 
 Email: wjdtjrwns1109@gmail.com  
 GitHub: [jseongnam](https://github.com/jseongnam)
+
+<!-- ieee-access-publications -->
+## IEEE Access Publications
+
+My research combines neural networks with numerical methods for solving nonlinear equations. These two papers explore where a learned prediction can help a solver and how to check the root it returns.
+
+### A Root Prediction System for Single-Variable Equations With Existing Taylor Polynomials
+
+**Seokjun Jeong and Yoosoo Oh · IEEE Access · Published, 2026**
+
+When a Taylor polynomial is already available for a single-variable equation, can it help predict a root? This work uses the polynomial representation to propose candidate roots and evaluates the residual in the original equation to assess each prediction.
+
+[Read the paper](https://doi.org/10.1109/ACCESS.2026.3697368) · [View code](https://github.com/jseongnam/single-variable-root-prediction)
+
+### Residual-Verified Global Neural Warm Starts for Evaluation-Efficient Scalar Root Finding
+
+**Seokjun Jeong and Yoosoo Oh · IEEE Access · Accepted, 2026**
+
+This work studies how to choose a starting point for Newton's method directly from a symbolic equation. A neural model proposes a center, safeguarded Newton iterations refine it, and a separate evaluation checks whether the final residual is at most `1e-10`.
+
+On the independent affine-proposal distribution, the learned initializer reduced the mean number of function evaluations from 17.1107 to 14.2385 across five training seeds, a **16.79% reduction** relative to rounded affine initialization. On the root-conditioned test draws, rounded affine initialization had the lower mean cost.
+
+[Read the paper](https://doi.org/10.1109/ACCESS.2026.3756405) · [View code](https://github.com/jseongnam/Residual_Verified_Neural_Warmstart) · [Open framework PDF](assets/rv-gc/framework.pdf)
+
+[![Framework from the second paper showing symbolic initialization, safeguarded Newton refinement, and independent residual verification](assets/rv-gc/framework.png)](assets/rv-gc/framework.pdf)
+<!-- /ieee-access-publications -->
