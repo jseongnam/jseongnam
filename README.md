@@ -1,3 +1,23 @@
+<!-- research-overview:start -->
+## Research publications
+
+**3 papers** · **2 accepted by IEEE Access** (one published) · **1 under review**
+
+| Paper | Status | Code |
+|---|---|---|
+| [A Root Prediction System for Single-Variable Equations With Existing Taylor Polynomials](https://doi.org/10.1109/ACCESS.2026.3697368) | IEEE Access · Published | [Repository](https://github.com/jseongnam/single-variable-root-prediction) |
+| [Residual-Verified Global Neural Warm Starts for Evaluation-Efficient Scalar Root Finding](https://doi.org/10.1109/ACCESS.2026.3756405) | IEEE Access · Accepted | [Repository](https://github.com/jseongnam/Residual_Verified_Neural_Warmstart) |
+| [Hybrid Deep Learning and Newton Refinement: A Baseline-Aware Correction Framework for Nonlinear Pipe-Flow Equations](https://www.researchsquare.com/article/rs-11211693/v1) | Under review · Research Square preprint | [Repository](https://github.com/jseongnam/Colebrook) |
+
+### Current work: neural warm starts for coupled pipe flow
+
+My first two papers studied root finding for single-variable equations. In this work, I extend that question to two parallel pipes: how should a fixed total flow divide between the branches so that their head losses agree?
+
+Starting from a physical estimate, a neural network adjusts the flow split in logit space and predicts a correction to each branch’s friction state. Newton refinement then solves the coupled equations. The study compares four neural architectures with classical initializers and measures both the starting residual and the number of Newton steps needed.
+
+[![Coupled pipe-flow correction and Newton refinement](https://raw.githubusercontent.com/jseongnam/Colebrook/main/docs/figures/01-framework.png)](https://github.com/jseongnam/Colebrook/blob/main/docs/figures/01-framework.pdf)
+
+<!-- research-overview:end -->
 # Seokjun Jeong
 <p align="center">
   <img src="./graphical_abstract.jpg" alt="Hybrid Neural-Numerical AI Systems" width="100%">
