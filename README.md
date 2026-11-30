@@ -12,7 +12,7 @@
 |---|---|---|
 | Taylor 다항식을 이용한 단일변수 방정식의 근 예측 | IEEE Access | 게재 |
 | 잔차 검증을 결합한 신경망 기반 근 찾기 | IEEE Access | 게재 승인 |
-| 신경망 보정과 Newton 방법을 결합한 병렬 관로 유동 해석 | Scientific Reports | 심사 중 · 프리프린트 공개 |
+| 신경망 보정과 Newton 방법을 결합한 병렬 관로 유동 해석 | Scientific Reports | 심사 중 · preprint 공개 |
 | 반복 주기별 포즈 분류와 영상 단위 행동 인식 | Signal, Image and Video Processing | 심사 중 |
 
 ### 1. Taylor 다항식을 이용한 단일변수 방정식의 근 예측
