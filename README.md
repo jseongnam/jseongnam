@@ -6,6 +6,12 @@
 
 수학을 전공하고 컴퓨터정보공학 석사과정에서 신경망과 수치해석을 결합하는 연구를 해 왔습니다. 비선형 방정식 연구에서는 **어디서 계산을 시작하면 더 적은 연산으로 해를 찾을 수 있는지**를, 영상 연구에서는 **여러 번 반복되는 동작을 어떻게 모아 영상 하나의 행동을 판별할지**를 다뤘습니다.
 
+## 실행해 볼 수 있는 ML 프로젝트
+
+**반복행동 인식**은 영상에서 관절을 추출하고, 반복 구간을 나눈 뒤, 각 구간의 예측을 영상 단위로 합칩니다. CPU 데모는 합성 관절 데이터 생성부터 모델 학습, 체크포인트 저장·재로딩, 행동 예측까지 한 명령으로 실행합니다. 학습된 체크포인트가 있으면 영상 한 편이나 관절 좌표 파일을 입력해 행동별 확률과 반복 구간 수를 JSON으로 확인할 수 있습니다.
+
+[CPU 데모 · 실행 방법과 예측 예시](https://github.com/jseongnam/skeleton-action-recognition#try-the-cpu-demo) · [수치해석 프로젝트 · 실행 방법과 테스트](https://github.com/jseongnam/Residual_Verified_Neural_Warmstart#quick-start)
+
 ## 연구 논문 4편
 
 | 연구 | 학술지 | 진행 상태 |
@@ -50,6 +56,12 @@
 ## English
 
 [Back to Korean](#korean)
+
+### Run the action recognition demo
+
+The CPU demo generates synthetic pose sequences, trains a Cycle-TCN, reloads the saved checkpoint, and predicts a single action. The inference CLI also accepts videos and saved keypoints with a compatible trained checkpoint.
+
+[CPU demo, inference commands and sample output](https://github.com/jseongnam/skeleton-action-recognition#try-the-cpu-demo)
 
 <!-- research-overview:start -->
 ## Research publications
